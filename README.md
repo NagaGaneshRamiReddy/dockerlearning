@@ -1,15 +1,6 @@
-Got it 👍
-Now I’ll give you **CLEAR, INTERVIEW-READY DEFINITIONS** for **EACH Docker CONCEPT**.
-These are **short, accurate, and safe to speak in interviews** (product-based level).
 
-Save this like a **Docker definitions handbook** 📘
-
----
 
 # 🐳 DOCKER – EACH CONCEPT DEFINITION (INTERVIEW READY)
-
----
-
 ## 1️⃣ Docker
 
 **Definition:**
